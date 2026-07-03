@@ -1,0 +1,25 @@
+# Core
+pydantic>=2.7,<3.0
+pydantic-settings>=2.3,<3.0
+
+# PDF Processing — PyMuPDF handles text, tables, and image extraction
+PyMuPDF>=1.24,<2.0
+
+# LLM — Groq for fast inference
+groq>=0.25,<1.0
+
+# Image processing
+Pillow>=10.3,<12.0
+
+# PDF Report Generation
+WeasyPrint>=62.0,<63.0
+Jinja2>=3.1,<4.0
+
+# UI
+streamlit>=1.36,<2.0
+
+# Logging
+loguru>=0.7,<1.0
+
+# Utilities
+python-dotenv>=1.0,<2.0
